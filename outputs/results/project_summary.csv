@@ -1,0 +1,2 @@
+Dataset_Rows,Dataset_Columns,KMeans_Clusters,Hierarchical_Clusters,DBSCAN_Clusters,Segment_Models_Trained,Best_Segment_Model,Best_Model_F1,Best_Model_Accuracy,Highest_Churn_Segment,Highest_Churn_Rate,Lowest_Churn_Segment,Lowest_Churn_Rate
+500,9,9,9,2,3,New Customers,1.0,1.0,New Customers,22.727272727272727,Budget-Conscious Customers,5.803571428571429

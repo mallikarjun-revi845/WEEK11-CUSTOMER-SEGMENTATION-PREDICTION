@@ -1,0 +1,4 @@
+Segment,Original_Accuracy,Tuned_Accuracy,Original_Precision,Tuned_Precision,Original_Recall,Tuned_Recall,Original_F1,Tuned_F1,Original_ROC_AUC,Tuned_ROC_AUC
+Budget-Conscious Customers,0.9777777777777777,0.9777777777777777,0.75,0.75,1.0,1.0,0.8571428571428571,0.8571428571428571,0.9841269841269842,0.9841269841269841
+New Customers,0.9545454545454546,1.0,1.0,1.0,0.8,1.0,0.8888888888888888,1.0,1.0,1.0
+Premium / High-Value Customers,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

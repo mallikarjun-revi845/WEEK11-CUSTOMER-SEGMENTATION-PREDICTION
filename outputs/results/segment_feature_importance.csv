@@ -1,0 +1,13 @@
+Segment,Feature,Importance
+Budget-Conscious Customers,Tenure,0.8059743834313922
+Budget-Conscious Customers,TotalCharges,0.09135277954097777
+Budget-Conscious Customers,MonthlyCharges,0.06670963334543807
+Budget-Conscious Customers,SeniorCitizen,0.035963203682192135
+New Customers,Tenure,0.6615826940808143
+New Customers,TotalCharges,0.16340806267190833
+New Customers,MonthlyCharges,0.154184525813391
+New Customers,SeniorCitizen,0.02082471743388637
+Premium / High-Value Customers,Tenure,0.8089206871910325
+Premium / High-Value Customers,TotalCharges,0.11774209240590444
+Premium / High-Value Customers,MonthlyCharges,0.06689272317785704
+Premium / High-Value Customers,SeniorCitizen,0.006444497225206138

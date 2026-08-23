@@ -1,0 +1,24 @@
+WEEK 11 - CUSTOMER SEGMENTATION & PREDICTION
+======================================================================
+
+1. The overall customer churn rate in the dataset is 10.60%.
+2. The largest customer segment is Budget-Conscious Customers.
+3. The highest churn rate was observed in New Customers, with a churn rate of 22.73%.
+4. The lowest churn rate was observed in Budget-Conscious Customers, with a churn rate of 5.80%.
+5. Under a 20% retention-success scenario, approximately 10.6 customers could potentially be retained.
+6. Segment-specific retention strategies can help businesses prioritize resources.
+7. Machine learning models can be used within customer segments to identify customers requiring additional attention.
+
+
+SEGMENT-SPECIFIC RECOMMENDATIONS
+======================================================================
+
+Budget-Conscious Customers
+Recommendation: Maintain strong customer experience. Use loyalty programs and targeted upgrades to strengthen long-term retention.
+
+New Customers
+Recommendation: Medium-priority retention strategy. Monitor customer engagement and provide personalized offers to reduce churn risk.
+
+Premium / High-Value Customers
+Recommendation: Maintain strong customer experience. Use loyalty programs and targeted upgrades to strengthen long-term retention.
+

@@ -1,0 +1,4 @@
+Segment,Customers,Churned_Customers,Churn_Rate,Retention_Assumption,Estimated_Customers_Retained
+Budget-Conscious Customers,224,13,5.803571428571429,20.0,2.6
+New Customers,110,25,22.727272727272727,20.0,5.0
+Premium / High-Value Customers,166,15,9.036144578313253,20.0,3.0

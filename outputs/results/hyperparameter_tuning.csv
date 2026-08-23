@@ -1,0 +1,4 @@
+Segment,Best_Parameters,Best_CV_F1
+Budget-Conscious Customers,"{'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}",0.7579365079365079
+New Customers,"{'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 5, 'n_estimators': 200}",0.6352941176470588
+Premium / High-Value Customers,"{'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}",0.8962962962962964

@@ -1,0 +1,4 @@
+Segment,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Test_Samples
+Budget-Conscious Customers,0.9777777777777777,0.75,1.0,0.8571428571428571,0.9841269841269841,45
+New Customers,1.0,1.0,1.0,1.0,1.0,22
+Premium / High-Value Customers,1.0,1.0,1.0,1.0,1.0,34
